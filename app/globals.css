@@ -3,25 +3,45 @@
 @tailwind utilities;
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+  /* --- Core (WARM LIGHT THEME) --- */
+  --color-bg: #F7F5F0;
+  --color-bg-elevated: #FFFFFF;
+  --color-bg-subtle: #EFECE5;
+  --color-surface: #E8E4DC;
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  /* --- Text --- */
+  --color-text-primary: #1A1715;
+  --color-text-secondary: #5C564D;
+  --color-text-tertiary: #8F887D;
+
+  /* --- Accent --- */
+  --color-accent: #C5710A;
+  --color-accent-hover: #A85E08;
+  --color-accent-subtle: rgba(197, 113, 10, 0.08);
+  --color-accent-text: #9A5A06;
+
+  /* --- Structural --- */
+  --color-border: #DDD8CE;
+  --color-border-hover: #C5BFB3;
+  --color-divider: #E8E4DC;
+
+  /* --- Dark accents (for contrast sections) --- */
+  --color-dark-bg: #1A1715;
+  --color-dark-text: #F7F5F0;
 }
 
 body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+  color: var(--color-text-primary);
+  background: var(--color-bg);
 }
 
-@layer utilities {
-  .text-balance {
-    text-wrap: balance;
-  }
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Selection color */
+::selection {
+  background: rgba(197, 113, 10, 0.15);
+  color: var(--color-text-primary);
 }
